@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily News</title>
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;       
+  line-height: 1.5;
+  background-color: #f0f0f0;
+  color: #222;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  background-color: #1a3a5c;
+  color: white;
+  padding: 1rem 5%;         
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 2rem;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+}
+
+nav li {
+  margin-left: 1.5rem;
+}
+
+nav a:hover {
+  color: yellow;
+}
+
+.banner {
+  height: 50vh;             
+  background-color: #2e6da4;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 5vw;            
+}
+
+.banner h2 {
+  font-size: 5vw;            
+  margin-bottom: 1rem;
+}
+
+.banner p {
+  font-size: 1.2rem;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 2rem auto;
+  display: flex;             
+  gap: 2rem;
+}
+
+.news {
+  width: 70%;
+}
+
+.sidebar {
+  width: 30%;
+}
+
+.news h3, .sidebar h3 {
+  margin-bottom: 1rem;
+  border-bottom: 2px solid #1a3a5c;
+  padding-bottom: 0.3rem;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.card {
+  width: calc(50% - 0.5rem);   
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 1rem;
+}
+
+.card .img {
+  height: 8rem;
+  background-color: #aaa;
+  margin-bottom: 0.8rem;
+  text-align: center;
+  line-height: 8rem;
+  color: white;
+}
+
+.card h4 {
+  margin-bottom: 0.5rem;
+}
+
+.card p {
+  font-size: 0.9rem;
+}
+
+.card:hover {
+  border: 1px solid #1a3a5c;
+}
+
+/* sidebar box */
+.box {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+.box ul {
+  margin-left: 1.2rem;
+}
+
+.box li {
+  margin-bottom: 0.5rem;
+}
+
+footer {
+  background-color: #1a3a5c;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-direction: column;    
+  }
+
+  .news, .sidebar {
+    width: 100%;
+  }
+
+  .banner h2 {
+    font-size: 7vw;
+  }
+}
+
+@media (max-width: 600px) {
+  header {
+    flex-direction: column;
+  }
+
+  header h1 {
+    font-size: 1.5rem;
+    margin-bottom: 0.5rem;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  nav li {
+    margin: 0.3rem 0.6rem;
+  }
+
+  .banner {
+    height: 40vh;
+  }
+
+  .banner h2 {
+    font-size: 8vw;
+  }
+
+  .card {
+    width: 100%;               
+  }
+}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>Daily News</h1>
+  <nav>
+    <ul>
+      <li><a href="#">Home</a></li>
+      <li><a href="#">World</a></li>
+      <li><a href="#">Tech</a></li>
+      <li><a href="#">Sports</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<section class="banner">
+  <h2>Top Story: Free Bus Travel for Students</h2>
+  <p>The city council has approved a new plan starting from January.</p>
+</section>
+
+<div class="container">
+
+  <div class="news">
+    <h3>Latest News</h3>
+    <div class="cards">
+
+      <div class="card">
+        <img src="s1.png" height="100px" width="100px">
+        <h4>New Phone Launched</h4>
+        <p>A new smartphone with a better camera and battery was launched today.</p>
+      </div>
+
+      <div class="card">
+        <img src="s2.png" height="100px" width="100px">
+        <h4>Local Team Wins Final</h4>
+        <p>The home team won the regional final in extra time after a great match.</p>
+      </div>
+
+      <div class="card">
+    <img src="s3.png" height="100px" width="100px">
+        <h4>Rain Expected This Week</h4>
+        <p>The weather department says there will be light rain in many areas.</p>
+      </div>
+
+      <div class="card">
+        <img src="s4.png" height="100px" width="100px">
+        <h4>College Fest Announced</h4>
+        <p>The annual college fest will begin next month with many events.</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="sidebar">
+    <div class="box">
+      <h3>Most Read</h3>
+      <ul>
+        <li>Free bus travel for students</li>
+        <li>Best phones under budget</li>
+        <li>Why the rain came late</li>
+        <li>Final match highlights</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h3>About Us</h3>
+      <p>Daily News brings you the latest news from around the world.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Daily News. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

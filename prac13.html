@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Foodie's Corner - Food Menu</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #fff8f0;
+            color: #333;
+        }
+
+        /* Header */
+        header {
+            background-color: #e85d04;
+            color: white;
+            text-align: center;
+            padding: 30px;
+        }
+
+        header h1 {
+            font-size: 35px;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 17px;
+        }
+
+        /* Navigation */
+        nav {
+            background-color: #333;
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            padding: 15px;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: orange;
+        }
+
+        /* Introduction */
+        .intro {
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        .intro h2 {
+            color: #d9480f;
+            margin-bottom: 10px;
+        }
+
+        /* Food Categories */
+        .categories {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+            padding: 15px;
+        }
+
+        .category {
+            background-color: #ffba08;
+            padding: 12px 25px;
+            border-radius: 20px;
+            font-weight: bold;
+        }
+
+        /* Food Menu */
+        .container {
+            display: flex;
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
+            align-items: stretch;
+            gap: 25px;
+            padding: 30px;
+        }
+
+        .food-card {
+            background-color: white;
+            flex: 1 1 220px;
+            max-width: 280px;
+            border-radius: 12px;
+            overflow: hidden;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        }
+
+        .food-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .food-card h3 {
+            color: #d9480f;
+            margin: 15px;
+        }
+
+        .food-card p {
+            padding: 0 15px;
+            line-height: 1.5;
+            color: #666;
+        }
+
+        .rating {
+            color: #f4a261;
+            margin-top: 10px;
+        }
+
+        .price {
+            color: green;
+            font-size: 21px;
+            font-weight: bold;
+            margin: 15px;
+        }
+
+        button {
+            background-color: #e85d04;
+            color: white;
+            border: none;
+            padding: 11px 22px;
+            margin-bottom: 20px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #bc3908;
+        }
+
+        /* Special Offer */
+        .offer {
+            background-color: #ffba08;
+            text-align: center;
+            padding: 30px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+
+        .offer h2 {
+            margin-bottom: 10px;
+            color: #7f2704;
+        }
+
+        /* About Section */
+        .about {
+            text-align: center;
+            padding: 30px;
+            line-height: 1.7;
+        }
+
+        .about h2 {
+            color: #d9480f;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            line-height: 1.8;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+            nav {
+                flex-direction: column;
+                align-items: center;
+                gap: 15px;
+            }
+
+            .container {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .food-card {
+                width: 100%;
+                max-width: 400px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Foodie's Corner </h1>
+        <p>Fresh Food | Great Taste | Affordable Prices</p>
+    </header>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Our Menu</a>
+        <a href="#offers">Special Offers</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <section class="intro" id="home">
+        <h2>Welcome to Foodie's Corner!</h2>
+        <p>Explore our delicious food collection made with fresh ingredients.</p>
+        <p>Enjoy your favourite meals at pocket-friendly prices.</p>
+    </section>
+
+    <h2 style="text-align:center; color:#d9480f;">
+        Explore Food Categories
+    </h2>
+
+    <section class="categories">
+        <div class="category"> Fast Food</div>
+        <div class="category"> Pizza</div>
+        <div class="category"> Italian</div>
+        <div class="category"> Healthy Food</div>
+        <div class="category"> Desserts</div>
+    </section>
+
+    <h2 id="menu" style="text-align:center; color:#d9480f; margin-top:25px;">
+        Our Delicious Menu
+    </h2>
+
+    <main class="container">
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=500" alt="Cheese Burger">
+            <h3>Cheese Burger</h3>
+            <p>Fresh burger with cheese, vegetables and special sauce.</p>
+            <div class="rating"> 4.8/5</div>
+            <div class="price">₹120</div>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1579751626657-72bc17010498?w=500" alt="Fresh Pizza">
+            <h3>Italian Pizza</h3>
+            <p>Delicious pizza topped with cheese and fresh vegetables.</p>
+            <div class="rating">4.7/5</div>
+            <div class="price">₹250</div>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1555949258-eb67b1ef0ceb?w=500" alt="Pasta">
+            <h3>White Sauce Pasta</h3>
+            <p>Creamy pasta prepared with herbs and delicious sauce.</p>
+            <div class="rating">4.5/5</div>
+            <div class="price">₹180</div>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=500" alt="Healthy Salad">
+            <h3>Healthy Salad</h3>
+            <p>A fresh combination of vegetables and healthy ingredients.</p>
+            <div class="rating">4.6/5</div>
+            <div class="price">₹100</div>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500" alt="Ice Cream">
+            <h3>Ice Cream</h3>
+            <p>Sweet and creamy dessert available in different flavours.</p>
+            <div class="rating">4.9/5</div>
+            <div class="price">₹80</div>
+            <button>Order Now</button>
+        </div>
+
+        <div class="food-card">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=500" alt="French Fries">
+            <h3>French Fries</h3>
+            <p>Crispy golden potato fries served with tasty dips.</p>
+            <div class="rating">4.4/5</div>
+            <div class="price">₹90</div>
+            <button>Order Now</button>
+        </div>
+
+    </main>
+
+    <section class="offer" id="offers">
+        <h2>Special Weekend Offer!</h2>
+        <p>Get 20% OFF on your favourite food items.</p>
+        <p>Enjoy delicious meals with exciting discounts!</p>
+    </section>
+
+    <section class="about" id="about">
+        <h2>About Us</h2>
+        <p>
+            Foodie's Corner is a food destination that brings together
+            delicious flavours, fresh ingredients and affordable prices.
+            Our aim is to provide quality food and a wonderful dining
+            experience to every customer.
+        </p>
+    </section>
+
+    <footer id="contact">
+        <h3>Foodie's Corner</h3>
+        <p>Email: foodiescorner@example.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Address: Mohali, Punjab, India</p>
+        <p>© 2026 Foodie's Corner | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>

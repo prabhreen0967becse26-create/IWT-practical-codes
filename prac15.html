@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pseudo-classes and Pseudo-elements</title>
+
+<style>
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f2f2f2;
+  color: #222;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+h2 {
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+}
+
+.box {
+  background-color: white;
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 15px auto;
+  max-width: 600px;
+}
+
+.title::before {
+  content: "★ ";
+  color: orange;
+}
+
+.title::after {
+  content: " ★";
+  color: orange;
+}
+.quote::before {
+  content: "“";
+  font-size: 30px;
+  color: #3498db;
+}
+
+.quote::after {
+  content: "”";
+  font-size: 30px;
+  color: #3498db;
+}
+.new::after {
+  content: " NEW";
+  background-color: red;
+  color: white;
+  font-size: 12px;
+  padding: 2px 5px;
+}
+.link::after {
+  content: " (" attr(href) ")";
+  font-size: 12px;
+  color: gray;
+}
+
+.required::after {
+  content: " *";
+  color: red;
+}
+
+.para::first-letter {
+  font-size: 40px;
+  color: #3498db;
+  font-weight: bold;
+}
+
+.para::first-line {
+  font-weight: bold;
+}
+.btn {
+  background-color: #3498db;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: #1f6391;
+}
+
+.btn:active {
+  background-color: black;
+}
+
+.list li:first-child {
+  color: green;
+  font-weight: bold;
+}
+
+.list li:last-child {
+  color: red;
+  font-weight: bold;
+}
+
+.list li:nth-child(even) {
+  background-color: #e8f4fc;
+}
+input[type="text"],
+input[type="email"] {
+  padding: 8px;
+  border: 2px solid gray;
+  width: 90%;
+}
+
+input:focus {
+  border-color: #3498db;
+  background-color: #eaf6ff;
+  outline: none;
+}
+
+input[type="email"]:valid {
+  border-color: green;
+}
+
+input[type="email"]:invalid {
+  border-color: red;
+}
+input:disabled {
+  background-color: #ddd;
+}
+
+a:link {
+  color: blue;
+}
+
+a:visited {
+  color: purple;
+}
+
+a:hover {
+  color: red;
+}
+@media (max-width: 500px) {
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<h1 class="title">Pseudo-classes and Pseudo-elements</h1>
+
+<h2>Part 1: Pseudo-elements (::before and ::after)</h2>
+
+<div class="box">
+  <h3>1. Stars around a heading</h3>
+  <p>The heading at the top has stars added with ::before and ::after. There are no stars in the HTML.</p>
+</div>
+
+<div class="box">
+  <h3>2. Quotation marks</h3>
+  <p class="quote">Practice makes a good programmer</p>
+</div>
+
+<div class="box">
+  <h3>3. NEW label</h3>
+  <p class="new">Assignment 3 uploaded</p>
+</div>
+
+<div class="box">
+  <h3>4. Show link address</h3>
+  <a class="link" href="https://www.w3schools.com">W3Schools</a>
+</div>
+
+<div class="box">
+  <h3>5. First letter and first line</h3>
+  <p class="para">Pseudo-elements let us style a part of an element. This paragraph has a big first letter and a bold first line, and we did not add any extra tags in the HTML for it. The rest of the text stays normal.</p>
+</div>
+
+<h2>Part 2: Pseudo-classes (:hover, :focus, etc.)</h2>
+
+<div class="box">
+  <h3>6. Button with :hover and :active</h3>
+  <button class="btn">Click Me</button>
+</div>
+
+<div class="box">
+  <h3>7. List with :first-child, :last-child and :nth-child</h3>
+  <ul class="list">
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>Flexbox</li>
+    <li>Media Queries</li>
+    <li>JavaScript</li>
+  </ul>
+</div>
+
+<div class="box">
+  <h3>8. Form with :focus, :valid, :invalid and :disabled</h3>
+  <p class="required">Email</p>
+  <input type="email" placeholder="Enter your email" required>
+  <p>Name (disabled)</p>
+  <input type="text" value="Cannot edit this" disabled>
+</div>
+
+<div class="box">
+  <h3>9. Links with :link, :visited and :hover</h3>
+  <a href="https://www.google.com">Google</a> |
+  <a href="https://www.wikipedia.org">Wikipedia</a>
+</div>
+
+</body>
+</html>

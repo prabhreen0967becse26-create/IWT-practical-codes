@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Accessible college student portal for courses, attendance, announcements and feedback.">
+    <title>CampusConnect - Student Portal</title>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+
+    <h1>CampusConnect - Student Portal</h1>
+
+    <p>Welcome to your college student dashboard.</p>
+
+    <img src="college-logo.png"
+         alt="CampusConnect college logo"
+         width="100">
+
+</header>
+
+<hr>
+
+<!-- SKIP NAVIGATION LINK -->
+<p>
+    <a href="#main-content">Skip to Main Content</a>
+</p>
+
+<!-- NAVIGATION -->
+<nav aria-label="Main navigation">
+
+    <h2>Navigation Menu</h2>
+
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#profile">Student Profile</a></li>
+        <li><a href="#courses">My Courses</a></li>
+        <li><a href="#attendance">Attendance</a></li>
+        <li><a href="#announcements">Announcements</a></li>
+        <li><a href="#feedback">Feedback Form</a></li>
+    </ul>
+
+</nav>
+
+<hr>
+
+<!-- MAIN CONTENT -->
+<main id="main-content">
+
+    <!-- HOME SECTION -->
+    <section id="home">
+
+        <h2>Student Dashboard</h2>
+
+        <p>
+            Access your academic details, attendance,
+            courses and college announcements.
+        </p>
+
+        <h3>Dashboard Overview</h3>
+
+        <table border="1">
+
+            <caption>Student Academic Summary</caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">Total Courses</th>
+                    <th scope="col">Attendance</th>
+                    <th scope="col">Pending Assignments</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>5</td>
+                    <td>85%</td>
+                    <td>3</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <hr>
+
+    <!-- PROFILE SECTION -->
+    <section id="profile">
+
+        <h2>Student Profile</h2>
+
+        <figure>
+            <figcaption>Student Profile Picture</figcaption>
+        </figure>
+
+        <dl>
+            <dt><strong>Student Name:</strong></dt>
+            <dd>Student Name</dd>
+
+            <dt><strong>Roll Number:</strong></dt>
+            <dd>101</dd>
+
+            <dt><strong>Course:</strong></dt>
+            <dd>B.Tech Computer Science</dd>
+
+            <dt><strong>Semester:</strong></dt>
+            <dd>First Semester</dd>
+
+            <dt><strong>Email:</strong></dt>
+            <dd>student@example.com</dd>
+        </dl>
+
+    </section>
+
+    <hr>
+
+    <!-- COURSES SECTION -->
+    <section id="courses">
+
+        <h2>My Courses</h2>
+
+        <table border="1">
+
+            <caption>Enrolled College Courses</caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">Subject</th>
+                    <th scope="col">Subject Code</th>
+                    <th scope="col">Faculty</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Programming in C</td>
+                    <td>CS101</td>
+                    <td>Mr. Sharma</td>
+                </tr>
+
+                <tr>
+                    <td>Web Technologies</td>
+                    <td>CS102</td>
+                    <td>Ms. Kaur</td>
+                </tr>
+
+                <tr>
+                    <td>Mathematics</td>
+                    <td>MA101</td>
+                    <td>Mrs. Verma</td>
+                </tr>
+
+                <tr>
+                    <td>Computer Fundamentals</td>
+                    <td>CS103</td>
+                    <td>Mr. Singh</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <hr>
+
+    <!-- ATTENDANCE SECTION -->
+    <section id="attendance">
+
+        <h2>Attendance Details</h2>
+
+        <table border="1">
+
+            <caption>Subject-wise Attendance Report</caption>
+
+            <thead>
+                <tr>
+                    <th scope="col">Subject</th>
+                    <th scope="col">Attendance</th>
+                    <th scope="col">Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>Programming in C</td>
+                    <td>90%</td>
+                    <td>Good</td>
+                </tr>
+
+                <tr>
+                    <td>Web Technologies</td>
+                    <td>85%</td>
+                    <td>Good</td>
+                </tr>
+
+                <tr>
+                    <td>Mathematics</td>
+                    <td>75%</td>
+                    <td>Satisfactory</td>
+                </tr>
+            </tbody>
+
+        </table>
+
+    </section>
+
+    <hr>
+
+    <!-- ANNOUNCEMENTS -->
+    <section id="announcements">
+
+        <h2>Latest Announcements</h2>
+
+        <article>
+
+            <h3>Examination Notice</h3>
+
+            <p>
+                Semester examination dates will
+                be announced soon.
+            </p>
+
+        </article>
+
+        <article>
+
+            <h3>College Fest</h3>
+
+            <p>
+                Registrations for the annual
+                college fest are now open.
+            </p>
+
+        </article>
+
+        <article>
+
+            <h3>Assignment Reminder</h3>
+
+            <p>
+                Submit all pending assignments
+                before the deadline.
+            </p>
+
+        </article>
+
+    </section>
+
+    <hr>
+
+    <!-- FEEDBACK FORM -->
+    <section id="feedback">
+
+        <h2>Student Feedback Form</h2>
+
+        <p>
+            Please complete this form to share
+            your suggestions with the college.
+        </p>
+
+        <form action="#" method="post">
+
+            <fieldset>
+
+                <legend>Personal Information</legend>
+
+                <p>
+                    <label for="name">Full Name:</label><br>
+
+                    <input type="text"
+                           id="name"
+                           name="student_name"
+                           placeholder="Enter your full name"
+                           autocomplete="name"
+                           required>
+                </p>
+
+                <p>
+                    <label for="email">Email Address:</label><br>
+
+                    <input type="email"
+                           id="email"
+                           name="email"
+                           placeholder="Enter your email"
+                           autocomplete="email"
+                           required>
+                </p>
+
+                <p>
+                    <label for="roll">Roll Number:</label><br>
+
+                    <input type="text"
+                           id="roll"
+                           name="roll_number"
+                           required>
+                </p>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+
+                <legend>Feedback Details</legend>
+
+                <p>
+                    <label for="category">
+                        Select Feedback Category:
+                    </label><br>
+
+                    <select id="category"
+                            name="category"
+                            required>
+
+                        <option value="">Choose a category</option>
+                        <option value="academic">Academic</option>
+                        <option value="faculty">Faculty</option>
+                        <option value="infrastructure">Infrastructure</option>
+                        <option value="other">Other</option>
+
+                    </select>
+                </p>
+
+                <p>
+                    Rate Your Experience:
+                </p>
+
+                <input type="radio"
+                       id="excellent"
+                       name="rating"
+                       value="excellent"
+                       required>
+
+                <label for="excellent">Excellent</label>
+
+                <br>
+
+                <input type="radio"
+                       id="good"
+                       name="rating"
+                       value="good">
+
+                <label for="good">Good</label>
+
+                <br>
+
+                <input type="radio"
+                       id="average"
+                       name="rating"
+                       value="average">
+
+                <label for="average">Average</label>
+
+                <br><br>
+
+                <p>
+                    <label for="message">
+                        Write Your Feedback:
+                    </label><br>
+
+                    <textarea id="message"
+                              name="feedback"
+                              rows="5"
+                              cols="40"
+                              placeholder="Enter your suggestions"
+                              required></textarea>
+                </p>
+
+            </fieldset>
+
+            <br>
+
+            <button type="submit">
+                Submit Feedback
+            </button>
+
+            <button type="reset">
+                Clear Form
+            </button>
+
+        </form>
+
+    </section>
+
+</main>
+
+<hr>
+
+<!-- FOOTER -->
+<footer>
+
+    <h2>CampusConnect</h2>
+
+    <address>
+        Contact us:
+        <a href="mailto:college@example.com">
+            college@example.com
+        </a>
+    </address>
+
+    <p>© 2026 CampusConnect. All Rights Reserved.</p>
+
+    <p>
+        <a href="#home">Back to Top</a>
+    </p>
+
+</footer>
+
+</body>
+</html>
